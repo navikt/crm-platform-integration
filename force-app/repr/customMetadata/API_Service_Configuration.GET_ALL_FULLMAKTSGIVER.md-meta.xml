@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <label>GET ALL FULLMAKTSGIVER</label>
     <protected>false</protected>
     <values>
@@ -57,7 +59,7 @@
             ]
             },
             {
-            &quot;fullmaktId&quot;: &quot;3fa85f24-5717-4562-b3fc-2c963f66afa6&quot;,
+            &quot;fullmaktId&quot;: &quot;3fa85f24-5717-4562-b3fc-2c963f66afa7&quot;,
             &quot;fullmaktsgiver&quot;: &quot;12345678910&quot;,
             &quot;fullmektig&quot;: &quot;12345678910&quot;,
             &quot;gyldigFraOgMed&quot;: &quot;2024-06-17&quot;,
@@ -65,7 +67,13 @@
             &quot;leserettigheter&quot;: [
             &quot;DAG&quot;,
             &quot;FOS&quot;,
-            &quot;PEN&quot;
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;FIP&quot;,
+            &quot;PEN&quot;,
+            &quot;SUP&quot;
             ],
             &quot;skriverettigheter&quot;: [
             &quot;DAG&quot;,
@@ -80,8 +88,8 @@
             ],
             &quot;endringslogg&quot;: [
             {
-            &quot;endringId&quot;: 9007199254740991,
-            &quot;registrert&quot;: &quot;2024-06-17T08:59:19.868Z&quot;,
+            &quot;endringId&quot;: 9007199254740990,
+            &quot;registrert&quot;: &quot;2024-06-16T08:59:19.868Z&quot;,
             &quot;registrertAv&quot;: &quot;string&quot;,
             &quot;kilde&quot;: &quot;BRUKER&quot;,
             &quot;hendelse&quot;: &quot;OPPRETTELSE_AV_BRUKER&quot;,
@@ -90,7 +98,44 @@
             &quot;leserettigheter&quot;: [
             &quot;DAG&quot;,
             &quot;FOS&quot;,
-            &quot;PEN&quot;
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;FIP&quot;,
+            &quot;PEN&quot;,
+            &quot;SUP&quot;
+            ],
+            &quot;skriverettigheter&quot;: [
+            &quot;DAG&quot;,
+            &quot;FOS&quot;,
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;FIP&quot;,
+            &quot;PEN&quot;,
+            &quot;SUP&quot;
+            ]
+            },
+            {
+            &quot;endringId&quot;: 9007199254740991,
+            &quot;registrert&quot;: &quot;2024-06-17T08:59:19.868Z&quot;,
+            &quot;registrertAv&quot;: &quot;string&quot;,
+            &quot;kilde&quot;: &quot;BRUKER&quot;,
+            &quot;hendelse&quot;: &quot;OPPHOER_AV_NAV&quot;,
+            &quot;gyldigFraOgMed&quot;: &quot;2024-06-17&quot;,
+            &quot;gyldigTilOgMed&quot;: &quot;2125-06-17&quot;,
+            &quot;leserettigheter&quot;: [
+            &quot;DAG&quot;,
+            &quot;FOS&quot;,
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;FIP&quot;,
+            &quot;PEN&quot;,
+            &quot;SUP&quot;
             ],
             &quot;skriverettigheter&quot;: [
             &quot;DAG&quot;,
@@ -107,13 +152,20 @@
             ]
             },
             {
-            &quot;fullmaktId&quot;: &quot;3fa85f24-5717-4562-b3fc-2c963f66afa6&quot;,
+            &quot;fullmaktId&quot;: &quot;3fa85f24-5717-4562-b3fc-2c963f66afa8&quot;,
             &quot;fullmaktsgiver&quot;: &quot;12345678910&quot;,
             &quot;fullmektig&quot;: &quot;12345678910&quot;,
             &quot;gyldigFraOgMed&quot;: &quot;2024-06-17&quot;,
             &quot;gyldigTilOgMed&quot;: &quot;2025-06-17&quot;,
             &quot;leserettigheter&quot;: [
-            &quot;PEN&quot;
+            &quot;DAG&quot;,
+            &quot;FOS&quot;,
+            &quot;PEN&quot;,
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;SUP&quot;
             ],
             &quot;skriverettigheter&quot;: [
             &quot;AAP&quot;,
@@ -124,8 +176,8 @@
             ],
             &quot;endringslogg&quot;: [
             {
-            &quot;endringId&quot;: 9007199254740991,
-            &quot;registrert&quot;: &quot;2024-06-17T08:59:19.868Z&quot;,
+            &quot;endringId&quot;: 9007199254740990,
+            &quot;registrert&quot;: &quot;2024-06-16T08:59:19.868Z&quot;,
             &quot;registrertAv&quot;: &quot;string&quot;,
             &quot;kilde&quot;: &quot;BRUKER&quot;,
             &quot;hendelse&quot;: &quot;OPPRETTELSE_AV_BRUKER&quot;,
@@ -134,7 +186,38 @@
             &quot;leserettigheter&quot;: [
             &quot;DAG&quot;,
             &quot;FOS&quot;,
-            &quot;PEN&quot;
+            &quot;PEN&quot;,
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;SUP&quot;
+            ],
+            &quot;skriverettigheter&quot;: [
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;SUP&quot;
+            ]
+            },
+            {
+            &quot;endringId&quot;: 9007199254740991,
+            &quot;registrert&quot;: &quot;2024-06-17T08:59:19.868Z&quot;,
+            &quot;registrertAv&quot;: &quot;string&quot;,
+            &quot;kilde&quot;: &quot;BRUKER&quot;,
+            &quot;hendelse&quot;: &quot;OPPHOER_AV_BRUKER&quot;,
+            &quot;gyldigFraOgMed&quot;: &quot;2024-06-17&quot;,
+            &quot;gyldigTilOgMed&quot;: &quot;2025-06-17&quot;,
+            &quot;leserettigheter&quot;: [
+            &quot;DAG&quot;,
+            &quot;FOS&quot;,
+            &quot;PEN&quot;,
+            &quot;AAP&quot;,
+            &quot;BIL&quot;,
+            &quot;EYB&quot;,
+            &quot;EYO&quot;,
+            &quot;SUP&quot;
             ],
             &quot;skriverettigheter&quot;: [
             &quot;AAP&quot;,
