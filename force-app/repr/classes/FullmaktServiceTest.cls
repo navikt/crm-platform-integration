@@ -41,10 +41,10 @@ public with sharing class FullmaktServiceTest {
         ApiMock.setTestMock(FullmaktService.services.GET_VERGEMAAL.name(), 200, 'OK');
         String identNr = '123456790';
 
-        Test.startTest();
+        System.Test.startTest();
         HttpResponse resp = FullmaktService.getVergemaal(identNr);
-        Test.stopTest();
+        System.Test.stopTest();
 
-        Assert.areEqual(resp.getStatusCode(), 200);
+        System.Assert.areEqual(200, resp.getStatusCode());
     }
 }
