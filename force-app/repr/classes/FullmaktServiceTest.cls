@@ -37,7 +37,7 @@ public with sharing class FullmaktServiceTest {
     }
 
     @IsTest
-    static void testGetVergemaal() {
+    static void shouldReturnSuccessfulResponse_WhenVergemaalLookupSucceeds() {
         ApiMock.setTestMock(FullmaktService.services.GET_VERGEMAAL.name(), 200, 'OK');
         String identNr = '123456790';
 
