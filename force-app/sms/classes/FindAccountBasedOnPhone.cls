@@ -11,9 +11,9 @@ public inherited sharing class FindAccountBasedOnPhone {
     }
     public static Person__c findPersonAccount(String phoneNum) {
         String phoneNumWithWildcard = '%' + phoneNum;
-        List<Person__c> personList = [SELECT Id, INT_KrrMobilePhone__c, CRM_Account__c 
+        List<Person__c> personList = [SELECT Id, INT_KrrMobilePhone__c, HOT_MobilePhoneOverride__c, CRM_Account__c 
                                       FROM Person__c 
-                                      WHERE INT_KrrMobilePhone__c LIKE :phoneNumWithWildcard LIMIT 1];
+                                      WHERE ((INT_KrrMobilePhone__c LIKE :phoneNumWithWildcard AND HOT_MobilePhoneOverride__c = null) OR HOT_MobilePhoneOverride__c LIKE :phoneNumWithWildcard)  LIMIT 1];
         
         if (!personList.isEmpty()) {
             return personList[0];
